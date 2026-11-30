@@ -1,7 +1,7 @@
 load(filename)
 load(fileobj, namehint="")
-# #copy this into terminal      python -m venv .venv
-
+#copy this into terminal      python -m venv .venv
+#activate w                   .venv\Scripts\activate
 import tkinter as tk
 
 window = tk.Tk()
