@@ -55,3 +55,10 @@ tk.Label(window, text="Songs", bg="lightgreen").pack(fill="x")
 tk.Label(window, )
 
 window.mainloop()
+
+# import pygame
+# pygame.init()
+# pygame.mixer.music.load(filename)
+# pygame.mixer.music.play()
+# while pygame.mixer.music.get_busy():
+#     pygame.time.Clock().tick(10)
