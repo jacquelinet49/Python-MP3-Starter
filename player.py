@@ -51,6 +51,7 @@ window = tk.Tk()
 window.geometry("300x200")
 
 tk.Label(window, text="Music player", bg="lightblue").pack(fill="x")
-
+tk.Label(window, text="Songs", bg="lightgreen").pack(fill="x")
+tk.Label(window, )
 
 window.mainloop()
