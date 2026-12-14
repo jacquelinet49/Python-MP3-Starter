@@ -1,11 +1,6 @@
 #copy this into terminal      python -m venv .venv
 #activate w                   .venv\Scripts\activate
 
-# import musicfile as music
-
-# load(musicfile)
-# load(musicobj, namehint="")
-
 
 
 import tkinter as tk
@@ -56,9 +51,9 @@ tk.Label(window, )
 
 window.mainloop()
 
-# import pygame
-# pygame.init()
-# pygame.mixer.music.load(filename)
-# pygame.mixer.music.play()
-# while pygame.mixer.music.get_busy():
-#     pygame.time.Clock().tick(10)
+import pygame
+pygame.init()
+pygame.mixer.music.load("nastelbom-happy-birthday-495860.mp3")
+pygame.mixer.music.play()
+while pygame.mixer.music.get_busy():
+    pygame.time.Clock().tick(10)
