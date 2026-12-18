@@ -1,8 +1,8 @@
 import pygame
 from PIL import Image
 
+val = 0
 x = input("What song do u want? happy birthday or merry christmas or halloween")
-song = []
 if x == "happy birthday" or x == "Happy Birthday":
     im = Image.open("happybirthday.jpg")
     im.show()
@@ -11,17 +11,16 @@ if x == "happy birthday" or x == "Happy Birthday":
     pygame.mixer.music.play()
     while pygame.mixer.music.get_busy():
         pygame.time.Clock().tick(10)
-    song.append(x)
-    print(song)
 
 elif x == "merry christmas" or x == "Merry Christmas":
-    im = Image.open("santa.jpg")
+    im = Image.open("merrychristmas.jpg")
     im.show()
     pygame.init()
     pygame.mixer.music.load("merrychristmas.mp3")
     pygame.mixer.music.play()
     while pygame.mixer.music.get_busy():
         pygame.time.Clock().tick(10)
+    val = 1
 elif x == "halloween" or x == "Halloween":
     im = Image.open("halloween.png")
     im.show()
@@ -30,11 +29,28 @@ elif x == "halloween" or x == "Halloween":
     pygame.mixer.music.play()
     while pygame.mixer.music.get_busy():
         pygame.time.Clock().tick(10)     
+    val = 2
 
-# song = ["happybirthday", "merrychristmas", "halloween"]
-# y = input("Skip? yes or no")
-# if y == "yes":
-#     im = Image.open(song[1])
-
+cover = ["happybirthday.jpg", "merrychristmas.jpg", "halloween.png"]
+song = ["happybirthday.mp3", "merrychristmas.mp3", "halloween.mp3"]
+y = input("Skip? yes or no")
+if y == "yes" or y == "Yes":
+    if val == 2:
+        val = 0
+        with Image.open(cover[val]) as imm:
+                imm.show()
+        pygame.init()
+        pygame.mixer.music.load(song[val])
+        pygame.mixer.music.play()
+        while pygame.mixer.music.get_busy():
+            pygame.time.Clock().tick(10)     
+    else:
+        with Image.open(cover[val+1]) as imm:
+            imm.show()
+        pygame.init()
+        pygame.mixer.music.load(song[val+1])
+        pygame.mixer.music.play()
+        while pygame.mixer.music.get_busy():
+            pygame.time.Clock().tick(10)     
 
 
