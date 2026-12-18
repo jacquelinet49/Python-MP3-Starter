@@ -1,5 +1,9 @@
 import pygame
 from PIL import Image
+import tkinter as tk
+
+window = tk.Tk()
+window.geometry("300x200")
 
 val = 0
 x = input("What song do u want? happy birthday or merry christmas or halloween")
@@ -52,5 +56,6 @@ if y == "yes" or y == "Yes":
         pygame.mixer.music.play()
         while pygame.mixer.music.get_busy():
             pygame.time.Clock().tick(10)     
+
 
 
